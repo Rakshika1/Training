@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <h1>Registration Form</h1>
+    </header>
+    <section>
+        <form action="./submit_page.txt" method="get">
+            <h2>Lets fill this form patiently</h2>
+            <p>
+                <label for="name">Name(required):</label>
+                <input type="text" name="name" id="name" required />
+            </p>
+
+            <p>
+                <label for="email"> Email ( required)</label>
+                <input type="email" name="email" id="email" required />
+            </p>
+            <p>
+                <label for="phone-number">Phone number</label>
+                <input type="tel" name="phone-number" id="phone-number" />
+            </p>
+            <p>
+                <label for="age">age</label>
+                <input type="number" name="age" id="age" />
+
+            </p>
+            <!-- Date of Birth -->
+            <p>
+                <label for="dob">Date of Birth:</label>
+                <input type="date" name="dob" id="dob">
+            </p>
+
+            <!-- Experience Level -->
+            <fieldset>
+                <legend>Experience Level</legend>
+
+                <input type="radio" name="experience" id="beginner" value="beginner" required>
+                <label for="beginner">Beginner</label>
+
+                <input type="radio" name="experience" id="intermediate" value="intermediate">
+                <label for="intermediate">Intermediate</label>
+
+                <input type="radio" name="experience" id="advanced" value="advanced">
+                <label for="advanced">Advanced</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Interested Workshops</legend>
+
+                <input type="checkbox" name="workshop" id="ai" value="ai">
+                <label for="ai">Artificial Intelligence</label>
+
+                <input type="checkbox" name="workshop" id="system-design" value="system-design">
+                <label for="system-design">System Design</label>
+
+                <input type="checkbox" name="workshop" id="maths" value="maths">
+                <label for="maths">Mathematics</label>
+            </fieldset>
+
+            <!-- Dropdown -->
+            <p>
+                <label for="occupation">Occupation:</label>
+
+                <select name="occupation" id="occupation" required>
+                    <option value="">Select your occupation</option>
+                    <option value="student">Student</option>
+                    <option value="developer">Developer</option>
+                    <option value="teacher">Teacher</option>
+                    <option value="other">Other</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="message">Additional Message:</label>
+
+                <textarea name="message" id="message" rows="5" cols="40" maxlength="500"></textarea>
+            </p>
+
+            <p>
+                <input type="checkbox" name="terms" id="terms" value="accepted" required>
+                <label for="terms">I accept the terms and conditions.</label>
+            </p>
+
+            <button type="submit">Register</button>
+            <button type="reset">Reset Form</button>
+            <button type="submit">Signme-up</button>
+        </form>
+
+    </section>
+
+</body>
+
+</html>
