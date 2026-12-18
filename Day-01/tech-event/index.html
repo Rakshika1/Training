@@ -5,23 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TechEvent 2027</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <header>
-        <h1>TechEvent 2027</h1>
-        <p>Here we ae bro lets start it now </p>
-        <nav id="navigation">
+        <div id="mainheading">
+            <h1>TechEvent 2027</h1>
+            <p>Here we ae bro lets start it now is the pr </p>
+        </div>
+
+        <nav id="nav">
             <ul>
                 <li><a href="./home.html">Home</a></li>
                 <li><a href="./workshop.html">Workshops</a></li>
                 <li><a href="./schedule.html">Schedule</a></li>
                 <li><a href="./registation.html">Registration</a></li>
-                <li><a href="#workshop">blaaa</a></li>
+
             </ul>
         </nav>
     </header>
-    <main>
+    <main id="maincontent">
+
         <section id="about">
             <h2>Confrenece name </h2>
             <p>That is the about section is her e</p>
@@ -31,19 +36,23 @@
         <section id="workshop">
             <h2>Worshop section is here </h2>
 
-            <article>
-                <h3>The ai work shop</h3>
-                <p>workshop 1</p>
-            </article>
+            <div class="workshop-cards">
+                <article>
+                    <span class="badge">NEW</span>
+                    <h3>The ai work shop</h3>
+                    <p>workshop 1</p>
+                </article>
 
-            <article>
-                <h3>the system design workshop is here </h3>
-                <p>Workshop 2</p>
-            </article>
-            <article>
-                <h3>The mathes workshop is here</h3>
-                <p>Workshop 3</p>
-            </article>
+                <article id="system-design">
+                    <h3>the system design workshop is here </h3>
+                    <p>Workshop 2</p>
+                </article>
+
+                <article>
+                    <h3>The mathes workshop is here</h3>
+                    <p>Workshop 3</p>
+                </article>
+            </div>
 
         </section>
         <aside id="venue">

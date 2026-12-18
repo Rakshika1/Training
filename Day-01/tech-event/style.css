@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #0f172a;
+    color: #f1f5f9;
+    text-align: center;
+}
+
+#mainheading {
+    padding: 48px 20px;
+
+}
+
+#mainheading h1 {
+    font: size 2.5rem;
+    margin: 0;
+}
+
+#mainheading p {
+    color: #cbd5e1;
+    margin-bottom: 0;
+}
+
+/* navigation */
+nav {
+    background-color: #1e293b;
+    padding: 16px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+nav a:hover {
+    color: #5eead4;
+
+}
+
+/* Main content */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 24px;
+    background-color: saddlebrown;
+}
+
+section {
+    margin-bottom: 22px;
+}
+
+h2 {
+    color: #0f172a;
+}
+
+/* About section */
+#about {
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.workshop-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.workshop-cards article {
+    flex: 1 1 220px;
+    position: relative;
+    background-color: white;
+    padding: 24px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0000000d;
+}
+.workshop-cards h3 {
+    color: #0f766e;
+    margin-bottom: 8px;
+}
+
+.workshop-cards p {
+    color: #64748b;
+}
+/*  NEW badge */
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #0f766e;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+/* Venue information */
+
+#venue {
+    background-color: #ccfbf1;
+    border-left: 4px solid #0f766e;
+    padding: 24px;
+    border-radius: 8px;
+}
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 32px;
+}
