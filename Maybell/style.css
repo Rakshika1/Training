@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+}
+
+.announcement-bar {
+    overflow: hidden;
+    background-color: #155e48;
+    color: white;
+}
+
+.announcement-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 15s linear infinite;
+
+}
+
+.announcement-group {
+    display: flex;
+    gap: 24px;
+    padding-right: 24px;
+    flex-shrink: 0;
+}
+
+.announcement-track p {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.announcement-track p:not(:last-child)::after {
+    content: "";
+    width: 30px;
+    height: 2px;
+    background-color: currentColor;
+    flex-shrink: 0;
+
+
+}
+
+
+.announcement-bar {
+    overflow: hidden;
+}
+
+
+@keyframes scroll {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translate(-100%);
+    }
+
+}
